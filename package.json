@@ -1,0 +1,9 @@
+{
+  "name": "ai-guru",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI Guru monorepo root scripts for concurrent frontend and backend development",
+  "scripts": {
+    "dev": "node scripts/dev.mjs"
+  }
+}

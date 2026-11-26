@@ -1,0 +1,178 @@
+{
+  "lesson_id": "f94e96e30f3c4615a7f7db737217014d",
+  "image_id": "c6a18bf0635c44ffbb2610f45b457922",
+  "known_image_sha256s": [
+    "535dce18c69c5a38a14f3855f87052a5eddfad28036647233ef6f0837814578e",
+    "c7ffb42366dc1dbc8db6bfa5eb0c1ee9242a8d3fb2c1c405599adf80c3ab2fc2"
+  ],
+  "prompt_version": "kindergarten-v2",
+  "model_used": "gemini-3-flash-preview",
+  "message": "Guru read your book! Let's learn together!",
+  "preview_url": "/lessons/chapter3-addition.png",
+  "translations": {
+    "en": {
+      "subject_name": "Math",
+      "chapter_or_topic": "Addition",
+      "chapter_overview": "Let's learn how to put things together and count them all up! Addition is so much fun."
+    },
+    "hi": {
+      "subject_name": "गणित",
+      "chapter_or_topic": "जोड़ (Addition)",
+      "chapter_overview": "आइए सीखें कि चीज़ों को साथ में कैसे रखते हैं और उन्हें एक साथ कैसे गिनते हैं! जोड़ करना बहुत मज़ेदार है।"
+    },
+    "gu": {
+      "subject_name": "ગણિત",
+      "chapter_or_topic": "સરવાળો (Addition)",
+      "chapter_overview": "ચાલો શીખીએ કે વસ્તુઓને ભેગી કરીને કુલ કેટલી થાય છે તે કેવી રીતે ગણાય! સરવાળો કરવો ખૂબ જ મજેદાર છે."
+    }
+  },
+  "concepts": [
+    {
+      "concept_id": "944daae6cf5e4751b45b8de0d3cd156c",
+      "concept_order": 0,
+      "canonical_title_en": "Adding Apples Together",
+      "suggested_characters": ["Timmy the Boy", "Happy Tree"],
+      "suggested_scenes": [
+        "Timmy holding 2 green apples next to a tree with 3 red apples.",
+        "A picnic blanket with 5 delicious apples lined up together."
+      ],
+      "translations": {
+        "en": {
+          "title": "Adding Apples Together",
+          "explanation": "When we put 3 apples and 2 apples together, we count them all to get 5 apples in total!",
+          "real_life_example": "If you have 3 crayons and your friend gives you 2 more, you have 5 crayons altogether!",
+          "story_narration": "Timmy picked 3 apples from the tree and 2 from the ground. Putting them together makes 5 yummy apples!"
+        },
+        "hi": {
+          "title": "सेबों को एक साथ जोड़ना",
+          "explanation": "जब हम 3 सेब और 2 सेब को एक साथ मिलाते हैं, तो कुल 5 सेब हो जाते हैं!",
+          "real_life_example": "अगर आपके पास 3 रंग हैं और आपका दोस्त आपको 2 और दे दे, तो आपके पास कुल 5 रंग हो जाते हैं!",
+          "story_narration": "टिमी ने पेड़ से 3 सेब और ज़मीन से 2 सेब उठाए। दोनों को मिलाने पर 5 मज़ेदार सेब बन गए!"
+        },
+        "gu": {
+          "title": "સફરજનનો સરવાળો",
+          "explanation": "જ્યારે આપણે 3 સફરજન અને 2 સફરજન ભેગા કરીએ છીએ, ત્યારે કુલ 5 સફરજન થાય છે!",
+          "real_life_example": "જો તમારી પાસે 3 રંગીન પેન્સિલ હોય અને તમારા મિત્ર તમને બીજી 2 આપે, તો તમારી પાસે કુલ 5 પેન્સિલ થાય!",
+          "story_narration": "ટિમીએ ઝાડ પરથી 3 સફરજન અને નીચેથી 2 સફરજન લીધા. બંને ભેગા કરવાથી કુલ 5 સફરજન થયા!"
+        }
+      }
+    },
+    {
+      "concept_id": "c3d2a1b40e5f4a889c1d2e3f4a5b6c01",
+      "concept_order": 1,
+      "canonical_title_en": "Activity 1: Adding Ducks (3 + 2 = 5)",
+      "suggested_characters": ["Ducky the Duck", "Guru"],
+      "suggested_scenes": [
+        "Three yellow ducks swimming in a blue pond as two more ducks join them to make five ducks."
+      ],
+      "translations": {
+        "en": {
+          "title": "Activity 1: Adding Ducks (3 + 2 = 5)",
+          "explanation": "Let's count and add ducks! 3 ducks in the pond plus 2 more ducks make 5 ducks altogether.",
+          "real_life_example": "See 3 little yellow ducks splashing in the pond and 2 friends waddling in to swim together.",
+          "story_narration": "Look at the cute pond! 3 swimming ducks are joined by 2 more, making 5 happy little ducks!"
+        },
+        "hi": {
+          "title": "गतिविधि 1: बत्तखों को जोड़ना (3 + 2 = 5)",
+          "explanation": "आओ बत्तखों को गिनकर जोड़ें! तालाब में 3 बत्तख और 2 और बत्तख मिलकर कुल 5 बत्तख बनती हैं।",
+          "real_life_example": "तालाब में 3 पीली बत्तखें तैर रही हैं और 2 और बत्तखें उनके साथ खेलने आती हैं।",
+          "story_narration": "प्यारे तालाब को देखो! 3 तैरती बत्तखों में 2 और बत्तखें मिल गईं, जिससे कुल 5 बत्तखें हो गईं!"
+        },
+        "gu": {
+          "title": "પ્રવૃત્તિ 1: બતકનો સરવાળો (3 + 2 = 5)",
+          "explanation": "ચાલો બતક ગણીને ઉમેરીએ! તળાવમાં 3 બતક અને બીજી 2 બતક મળીને કુલ 5 બતક થાય છે.",
+          "real_life_example": "તળાવમાં 3 નાની પીળી બતક તરે છે અને બીજી 2 મિત્રો તેમની સાથે તરવા આવે છે.",
+          "story_narration": "સુંદર તળાવ જુઓ! 3 તરતી બતકો સાથે બીજી 2 બતક જોડાઈને કુલ 5 ખુશ બતકો બની!"
+        }
+      }
+    },
+    {
+      "concept_id": "c3d2a1b40e5f4a889c1d2e3f4a5b6c02",
+      "concept_order": 2,
+      "canonical_title_en": "Activity 2: Adding Balloons (4 + 3 = 7)",
+      "suggested_characters": ["Boly the Balloon", "Guru"],
+      "suggested_scenes": [
+        "Four bright balloons floating together with three more colorful balloons to make seven balloons."
+      ],
+      "translations": {
+        "en": {
+          "title": "Activity 2: Adding Balloons (4 + 3 = 7)",
+          "explanation": "Now let's add colorful balloons! 4 balloons plus 3 more balloons make 7 balloons in total.",
+          "real_life_example": "Holding 4 balloons in one bunch and adding 3 more party balloons makes 7 floating balloons!",
+          "story_narration": "Four shiny balloons float in the sky, then three more drift over so seven bright balloons dance together!"
+        },
+        "hi": {
+          "title": "गतिविधि 2: गुब्बारों को जोड़ना (4 + 3 = 7)",
+          "explanation": "अब आओ रंग-बिरंगे गुब्बारे जोड़ें! 4 गुब्बारे और 3 और गुब्बारे मिलकर कुल 7 गुब्बारे बनते हैं।",
+          "real_life_example": "हाथ में 4 गुब्बारे और 3 और पार्टी के गुब्बारे मिलाकर कुल 7 गुब्बारे होते हैं!",
+          "story_narration": "आसमान में 4 चमकीले गुब्बारे तैर रहे हैं, फिर 3 और आ गए और पूरे 7 गुब्बारे नाचने लगे!"
+        },
+        "gu": {
+          "title": "પ્રવૃત્તિ 2: ફુગ્ગાનો સરવાળો (4 + 3 = 7)",
+          "explanation": "હવે ચાલો રંગબેરંગી ફુગ્ગા ઉમેરીએ! 4 ફુગ્ગા અને બીજા 3 ફુગ્ગા મળીને કુલ 7 ફુગ્ગા થાય છે.",
+          "real_life_example": "એક ગુચ્છામાં 4 ફુગ્ગા અને બીજા 3 ફુગ્ગા ભેગા કરવાથી કુલ 7 ફુગ્ગા થાય!",
+          "story_narration": "આકાશમાં 4 ચમકતા ફુગ્ગા તરે છે, પછી બીજા 3 ફુગ્ગા આવ્યા અને કુલ 7 ફુગ્ગા સાથે નાચવા લાગ્યા!"
+        }
+      }
+    },
+    {
+      "concept_id": "766047bf72bb45a68c76d2197becfb60",
+      "concept_order": 3,
+      "canonical_title_en": "Adding with Fingers",
+      "suggested_characters": ["Fingie the Friendly Hand"],
+      "suggested_scenes": [
+        "A hand showing 3 fingers held up, plus 1 finger, making 4 fingers total."
+      ],
+      "translations": {
+        "en": {
+          "title": "Adding with Fingers",
+          "explanation": "You can always use your fingers to add! Hold up 3 fingers and 1 more finger to make 4.",
+          "real_life_example": "Showing 3 fingers on one hand and 1 finger on the other hand to count to 4.",
+          "story_narration": "Use your magical fingers! Hold up 3 fingers, add 1 more, and count 1, 2, 3, 4 fingers!"
+        },
+        "hi": {
+          "title": "उंगलियों से जोड़ना",
+          "explanation": "आप जोड़ने के लिए हमेशा अपनी उंगलियों का उपयोग कर सकते हैं! 3 उंगलियां उठाएं और 1 और उंगली मिलाकर 4 बनाएं।",
+          "real_life_example": "एक हाथ पर 3 उंगलियां और दूसरे हाथ पर 1 उंगली दिखाकर कुल 4 गिनना।",
+          "story_narration": "अपनी जादुई उंगलियों का इस्तेमाल करो! 3 उंगलियां उठाओ, 1 और जोड़ो, और गिनो 1, 2, 3, 4 उंगलियां!"
+        },
+        "gu": {
+          "title": "આંગળીઓ વડે સરવાળો",
+          "explanation": "તમે સરવાળો કરવા માટે હંમેશા તમારી આંગળીઓનો ઉપયોગ કરી શકો છો! 3 આંગળીઓ ઊંચી કરો અને બીજી 1 આંગળી ઉમેરીને 4 બનાવો.",
+          "real_life_example": "એક હાથ પર 3 આંગળીઓ અને બીજા હાથ પર 1 આંગળી બતાવીને કુલ 4 ગણવા.",
+          "story_narration": "તમારી જાદુઈ આંગળીઓનો ઉપયોગ કરો! 3 આંગળીઓ બતાવો, બીજી 1 ઉમેરો અને ગણો 1, 2, 3, 4 આંગળીઓ!"
+        }
+      }
+    },
+    {
+      "concept_id": "ba2533b7bc8c45c6acb858a5457d2970",
+      "concept_order": 4,
+      "canonical_title_en": "Counting Ducks and Balloons",
+      "suggested_characters": ["Ducky the Duck", "Boly the Balloon"],
+      "suggested_scenes": [
+        "Three little yellow ducks swimming in a pond with two ducks walking up.",
+        "Four colorful balloons floating next to three shiny balloons."
+      ],
+      "translations": {
+        "en": {
+          "title": "Counting Ducks and Balloons",
+          "explanation": "We can add any objects! 3 ducks plus 2 ducks make 5 ducks, and 4 balloons plus 3 balloons make 7 balloons.",
+          "real_life_example": "Counting 3 red blocks and 3 blue blocks to see how many building blocks you have.",
+          "story_narration": "Look at the cute pond! 3 swimming ducks joined by 2 more make 5 happy little ducks!"
+        },
+        "hi": {
+          "title": "बत्तखों और गुब्बारों को गिनना",
+          "explanation": "हम किसी भी चीज़ को जोड़ सकते हैं! 3 बत्तख और 2 बत्तख मिलकर 5 बत्तख बनती हैं, और 4 गुब्बारे और 3 गुब्बारे मिलकर 7 गुब्बारे बनते हैं।",
+          "real_life_example": "अपने खिलौनों को गिनना, जैसे 3 लाल गेंदे और 3 नीली गेंदे मिलकर 6 गेंदें होना।",
+          "story_narration": "प्यारे तालाब को देखो! 3 तैरती बत्तखों में 2 और बत्तखें मिल गईं, जिससे कुल 5 बत्तखें हो गईं!"
+        },
+        "gu": {
+          "title": "બતક અને ફુગ્ગા ગણવા",
+          "explanation": "આપણે કોઈપણ વસ્તુઓ ઉમેરી શકીએ છીએ! 3 બતક વત્તા 2 બતક એટલે 5 બતક, અને 4 ફુગ્ગા વત્તા 3 ફુગ્ગા એટલે 7 ફુગ્ગા.",
+          "real_life_example": "તમારી પાસે રહેલા રમકડાં ગણવા, જેમ કે 3 લાલ દડા અને 3 બ્લુ દડા ભેગા થઈને 6 દડા થાય.",
+          "story_narration": "સુંદર તળાવ જુઓ! 3 તરતી બતકો સાથે બીજી 2 બતક જોડાઈને કુલ 5 ખુશ બતકો બની!"
+        }
+      }
+    }
+  ]
+}

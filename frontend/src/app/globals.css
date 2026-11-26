@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5fbff;
+  --foreground: #2d2654;
+  --pastel-sky: #cfefff;
+  --pastel-yellow: #fff2b8;
+  --pastel-lavender: #e8ddff;
+  --pastel-peach: #ffdfd0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Nunito", "Fredoka", "SF Pro Rounded", "Segoe UI Rounded",
+    "Hiragino Maru Gothic ProN", "Noto Sans Devanagari", "Noto Sans Gujarati",
+    ui-rounded, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1.5deg);
+  }
+}
+
+@keyframes floatMedium {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(-2.5deg);
+  }
+}
+
+@keyframes floatFast {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.04);
+  }
+}
+
+@keyframes guruBob {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes guruWave {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-16deg);
+  }
+  50% {
+    transform: rotate(8deg);
+  }
+  75% {
+    transform: rotate(-12deg);
+  }
+}
+
+@keyframes guruBlink {
+  0%,
+  44%,
+  48%,
+  92%,
+  96%,
+  100% {
+    transform: scaleY(1);
+  }
+  46%,
+  94% {
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.88) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15) rotate(12deg);
+  }
+}
+
+@keyframes cloudDrift {
+  0%,
+  100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(18px);
+  }
+}
+
+@keyframes shadowPulse {
+  0%,
+  100% {
+    transform: scaleX(1);
+    opacity: 0.25;
+  }
+  50% {
+    transform: scaleX(0.88);
+    opacity: 0.16;
+  }
+}
+
+@keyframes popGiggle {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  25% {
+    transform: scale(1.1) rotate(-6deg);
+  }
+  55% {
+    transform: scale(1.12) rotate(6deg);
+  }
+  80% {
+    transform: scale(0.97) rotate(-2deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-float-medium {
+  animation: floatMedium 4.2s ease-in-out infinite;
+}
+
+.animate-float-fast {
+  animation: floatFast 3.4s ease-in-out infinite;
+}
+
+.animate-guru-bob {
+  animation: guruBob 3.6s ease-in-out infinite;
+}
+
+.animate-guru-wave {
+  animation: guruWave 2.8s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: 85% 75%;
+}
+
+.animate-guru-blink {
+  animation: guruBlink 5.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-twinkle {
+  animation: twinkle 3.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-cloud-drift {
+  animation: cloudDrift 10s ease-in-out infinite;
+}
+
+.animate-shadow-pulse {
+  animation: shadowPulse 5.5s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-pop-giggle {
+  animation: popGiggle 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-medium,
+  .animate-float-fast,
+  .animate-guru-bob,
+  .animate-guru-wave,
+  .animate-guru-blink,
+  .animate-twinkle,
+  .animate-cloud-drift,
+  .animate-shadow-pulse,
+  .animate-pop-giggle {
+    animation: none;
+  }
+}
