@@ -62,6 +62,40 @@ class GeminiModelConfigTests(unittest.TestCase):
             contents="Reply with the single word: OK",
         )
 
+    def test_cors_origins_normalize_trailing_slashes_and_optional_regex(self) -> None:
+        cfg = Settings(
+            _env_file=None,
+            cors_origins=" https://ai-guru.vercel.app/ , http://localhost:3000/// , ",
+            cors_origin_regex="  ^https://.*\\.vercel\\.app$  ",
+        )
+        self.assertEqual(
+            cfg.cors_origin_list,
+            ["https://ai-guru.vercel.app", "http://localhost:3000"],
+        )
+        self.assertEqual(cfg.cors_origin_regex_value, r"^https://.*\.vercel\.app$")
+
+        empty_regex_cfg = Settings(_env_file=None, cors_origin_regex="   ")
+        self.assertIsNone(empty_regex_cfg.cors_origin_regex_value)
+
+    def test_api_health_and_preflight_cors_headers(self) -> None:
+        client = TestClient(app)
+        res = client.get("/api/health")
+        self.assertEqual(res.status_code, 200)
+        self.assertEqual(res.json(), {"status": "ok", "service": settings.app_name})
+
+        preflight = client.options(
+            "/api/health",
+            headers={
+                "Origin": "http://localhost:3000",
+                "Access-Control-Request-Method": "GET",
+            },
+        )
+        self.assertEqual(preflight.status_code, 200)
+        self.assertEqual(
+            preflight.headers.get("access-control-allow-origin"),
+            "http://localhost:3000",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

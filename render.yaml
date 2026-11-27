@@ -1,0 +1,48 @@
+# Render Blueprint for AI Guru FastAPI backend (Free Tier).
+# Note on Render Free Tier storage:
+# - Persistent disks are NOT available on the Free plan.
+# - The filesystem under backend/ is ephemeral: SQLite records, user-uploaded
+#   textbook images, cached TTS audio, and generated MP4 videos are temporary
+#   and reset whenever the instance restarts, redeploys, or spins down.
+# - Built-in Chapter 3 (Addition) lessons are automatically seeded on startup
+#   from backend/app/seed_data/chapter3_addition.json via ensure_local_chapter3_lesson().
+
+services:
+  - type: web
+    name: ai-guru-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: APP_NAME
+        value: AI Guru
+      - key: ENVIRONMENT
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3-flash-preview
+      - key: GEMINI_FALLBACK_MODELS
+        value: gemini-3.5-flash-lite,gemini-3.1-flash-lite
+      # Set CORS_ORIGINS to your deployed Vercel production URL (comma-separated, trailing slashes auto-stripped).
+      - key: CORS_ORIGINS
+        value: http://localhost:3000,http://127.0.0.1:3000
+      # Optional regex for Vercel preview deployment URLs (e.g. ^https://.*\.vercel\.app$).
+      - key: CORS_ORIGIN_REGEX
+        value: ^https://.*\.vercel\.app$
+      # Ephemeral Free-Tier local paths (no persistent disk attached).
+      - key: DATABASE_FILE
+        value: data/ai_guru.db
+      - key: IMAGE_STORAGE_DIR
+        value: storage/images
+      - key: AUDIO_STORAGE_DIR
+        value: storage/audio
+      - key: VIDEO_STORAGE_DIR
+        value: storage/videos
+      - key: TEMP_UPLOAD_DIR
+        value: tmp_uploads

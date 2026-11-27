@@ -14,6 +14,7 @@ class Settings(BaseSettings):
     host: str = "127.0.0.1"
     port: int = 8000
     cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
+    cors_origin_regex: str = ""
     max_upload_size_bytes: int = 15 * 1024 * 1024
     temp_upload_dir: str = "tmp_uploads"
     image_storage_dir: str = "storage/images"
@@ -62,8 +63,19 @@ class Settings(BaseSettings):
 
     @property
     def cors_origin_list(self) -> list[str]:
-        """Parse comma-separated CORS origins into a clean list."""
-        return [origin.strip() for origin in self.cors_origins.split(",") if origin.strip()]
+        """Parse comma-separated CORS origins and strip trailing slashes."""
+        normalized: list[str] = []
+        for origin in self.cors_origins.split(","):
+            cleaned = origin.strip().rstrip("/")
+            if cleaned:
+                normalized.append(cleaned)
+        return normalized
+
+    @property
+    def cors_origin_regex_value(self) -> str | None:
+        """Return optional CORS origin regex pattern or None when unset."""
+        cleaned = self.cors_origin_regex.strip()
+        return cleaned or None
 
     @property
     def upload_storage_path(self) -> Path:
